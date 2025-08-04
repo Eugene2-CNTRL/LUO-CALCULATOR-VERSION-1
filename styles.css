@@ -1,0 +1,139 @@
+#display {
+    width: 50%;
+    height: 300px;
+    background-color: rgb(28, 53, 3);
+    float: left;
+    font-size: 100px;
+    font-weight: bold;
+    color: white;
+
+
+
+}
+
+button {
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 200px;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    cursor: pointer;
+
+
+}
+
+#keys {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: 400px;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.operator {
+    color: white;
+    background-color: orange;
+}
+
+.operator:active {
+    background-color: rgb(235, 221, 198);
+    scale: 90%;
+}
+
+.operator:hover {
+    background-color: rgb(255, 184, 52);
+}
+
+button:active {
+    background-color: rgb(17, 17, 17);
+    scale: 90%;
+}
+
+button:hover {
+    background-color: rgb(111, 89, 89);
+}
+
+body {
+    background-color: rgb(60, 60, 60);
+}
+
+.anuko {
+    background-color: whitesmoke;
+    color: black;
+}
+
+.anuko:active {
+    scale: 110%;
+}
+
+.allan {
+    background-color: black;
+    font-size: small;
+    transition: 2s;
+
+}
+
+.allan:hover {
+    scale: 110%
+}
+
+.allan:active {
+    scale: 120%
+}
+
+.ruche {
+    background-color: green;
+}
+
+.duoko {
+    background-color: blue;
+}
+
+.ndalo {
+    background-color: red;
+}
+
+.golo {
+    background-color: green;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    font-weight: bold;
+
+
+}
+
+.free {
+
+    animation-name: ouma;
+    animation-iteration-count: infinite;
+    animation-duration: 5s;
+
+}
+
+
+
+@keyframes ouma {
+    0% {
+        scale: 110%;
+    }
+
+    50% {
+        scale: 120%
+    }
+
+    100% {
+        scale: 130%
+    }
+}
+
+body {
+    background-image: url('IMG-20250601-WA0002.jpg');
+    background-repeat: no-repeat;
+    background-position: cover;
+}
